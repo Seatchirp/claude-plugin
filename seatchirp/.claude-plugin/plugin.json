@@ -1,0 +1,25 @@
+{
+  "name": "seatchirp",
+  "displayName": "Seatchirp",
+  "version": "1.0.0",
+  "description": "Create, inspect, update, and pause restaurant availability alerts in your Seatchirp account. Seatchirp emails you when a matching table opens; it never books tables or takes payments.",
+  "author": {
+    "name": "Seatchirp",
+    "email": "hello@seatchirp.com",
+    "url": "https://seatchirp.com"
+  },
+  "homepage": "https://seatchirp.com/connect-assistant#claude",
+  "license": "MIT",
+  "keywords": [
+    "restaurants",
+    "dining",
+    "reservations",
+    "availability",
+    "alerts"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://seatchirp.com/connect-assistant#claude",
+  "supportUrl": "https://seatchirp.com/faq",
+  "privacyPolicyUrl": "https://seatchirp.com/privacy",
+  "termsOfServiceUrl": "https://seatchirp.com/terms"
+}

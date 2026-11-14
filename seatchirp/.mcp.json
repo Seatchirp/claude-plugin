@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seatchirp": {
+      "type": "http",
+      "url": "https://api.seatchirp.com/mcp"
+    }
+  }
+}

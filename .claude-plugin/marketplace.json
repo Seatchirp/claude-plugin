@@ -1,0 +1,16 @@
+{
+  "name": "seatchirp",
+  "description": "Seatchirp plugins for Claude.",
+  "owner": {
+    "name": "Seatchirp",
+    "email": "hello@seatchirp.com",
+    "url": "https://seatchirp.com"
+  },
+  "plugins": [
+    {
+      "name": "seatchirp",
+      "source": "./seatchirp",
+      "description": "Create, inspect, update, and pause restaurant availability alerts in your Seatchirp account."
+    }
+  ]
+}
