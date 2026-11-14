@@ -9,6 +9,7 @@
     "url": "https://seatchirp.com"
   },
   "homepage": "https://seatchirp.com/connect-assistant#claude",
+  "repository": "https://github.com/Seatchirp/claude-plugin",
   "license": "MIT",
   "keywords": [
     "restaurants",
