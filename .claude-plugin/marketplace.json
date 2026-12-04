@@ -10,7 +10,7 @@
     {
       "name": "seatchirp",
       "source": "./seatchirp",
-      "description": "Create, inspect, update, and pause restaurant availability alerts in your Seatchirp account."
+      "description": "Manage restaurant availability, flight price, and hotel price watches in your Seatchirp account."
     }
   ]
 }

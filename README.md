@@ -2,8 +2,9 @@
 
 This repository is the Seatchirp plugin marketplace for Claude. It contains one
 plugin, [`seatchirp`](seatchirp/), which lets you create, check, change and pause
-Seatchirp restaurant availability alerts by talking to Claude. Seatchirp emails
-you when a matching table opens; it never books tables or takes payments.
+Seatchirp restaurant availability alerts, one-way flight price watches and hotel
+price watches by talking to Claude. Seatchirp emails you when a match appears;
+it never books tables or travel and never takes payments.
 
 Install it in Claude Code:
 

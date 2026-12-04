@@ -15,6 +15,8 @@ reservation was made or held, and never ask for card or payment details. If the
 user wants to book, explain that Seatchirp sends an email when a table opens and
 they book it themselves.
 
+Flight and hotel price watches are covered by the `travel-watches` skill.
+
 ## Tools
 
 | Tool | Use it to |
